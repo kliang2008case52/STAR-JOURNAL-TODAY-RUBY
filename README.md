@@ -1,3 +1,1 @@
-# simple_file.rb
-
-A description of this package.
+[~</Star Today Journals of bibles studies by Kathleen Jean Liang/RUBY>]
